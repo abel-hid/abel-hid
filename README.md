@@ -25,60 +25,28 @@ Full-stack software engineer. I build web apps and the servers behind them, from
 
 **Languages**
 
-<img src="assets/tools/typescript.svg" alt="TypeScript" title="TypeScript" width="80" height="70">
-<img src="assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="80" height="70">
-<img src="assets/tools/python.svg" alt="Python" title="Python" width="80" height="70">
-<img src="assets/tools/c.svg" alt="C" title="C" width="80" height="70">
-<img src="assets/tools/cpp.svg" alt="C++" title="C++" width="80" height="70">
-<img src="assets/tools/java.svg" alt="Java" title="Java" width="80" height="70">
-<img src="assets/tools/bash.svg" alt="Bash" title="Bash" width="80" height="70">
-<img src="assets/tools/sql.svg" alt="SQL" title="SQL" width="80" height="70">
+<p><img src="assets/tools/typescript.svg" alt="TypeScript" title="TypeScript" width="80" height="70"> <img src="assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="80" height="70"> <img src="assets/tools/python.svg" alt="Python" title="Python" width="80" height="70"> <img src="assets/tools/c.svg" alt="C" title="C" width="80" height="70"> <img src="assets/tools/cpp.svg" alt="C++" title="C++" width="80" height="70"> <img src="assets/tools/java.svg" alt="Java" title="Java" width="80" height="70"> <img src="assets/tools/bash.svg" alt="Bash" title="Bash" width="80" height="70"> <img src="assets/tools/sql.svg" alt="SQL" title="SQL" width="80" height="70"></p>
 
 **Frontend**
 
-<img src="assets/tools/react.svg" alt="React" title="React" width="80" height="70">
-<img src="assets/tools/nextjs.svg" alt="Next.js" title="Next.js" width="80" height="70">
-<img src="assets/tools/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="80" height="70">
-<img src="assets/tools/threejs.svg" alt="Three.js" title="Three.js" width="80" height="70">
+<p><img src="assets/tools/react.svg" alt="React" title="React" width="80" height="70"> <img src="assets/tools/nextjs.svg" alt="Next.js" title="Next.js" width="80" height="70"> <img src="assets/tools/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="80" height="70"> <img src="assets/tools/threejs.svg" alt="Three.js" title="Three.js" width="80" height="70"></p>
 
 **Backend**
 
-<img src="assets/tools/nodejs.svg" alt="Node.js" title="Node.js" width="80" height="70">
-<img src="assets/tools/express.svg" alt="Express" title="Express" width="80" height="70">
-<img src="assets/tools/fastapi.svg" alt="FastAPI" title="FastAPI" width="80" height="70">
-<img src="assets/tools/flask.svg" alt="Flask" title="Flask" width="80" height="70">
-<img src="assets/tools/django.svg" alt="Django" title="Django" width="80" height="70">
-<img src="assets/tools/socketio.svg" alt="Socket.IO" title="Socket.IO" width="80" height="70">
-<img src="assets/tools/webrtc.svg" alt="WebRTC" title="WebRTC" width="80" height="70">
+<p><img src="assets/tools/nodejs.svg" alt="Node.js" title="Node.js" width="80" height="70"> <img src="assets/tools/express.svg" alt="Express" title="Express" width="80" height="70"> <img src="assets/tools/fastapi.svg" alt="FastAPI" title="FastAPI" width="80" height="70"> <img src="assets/tools/flask.svg" alt="Flask" title="Flask" width="80" height="70"> <img src="assets/tools/django.svg" alt="Django" title="Django" width="80" height="70"> <img src="assets/tools/socketio.svg" alt="Socket.IO" title="Socket.IO" width="80" height="70"> <img src="assets/tools/webrtc.svg" alt="WebRTC" title="WebRTC" width="80" height="70"></p>
 
 **Databases**
 
-<img src="assets/tools/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="80" height="70">
-<img src="assets/tools/mysql.svg" alt="MySQL" title="MySQL" width="80" height="70">
-<img src="assets/tools/mariadb.svg" alt="MariaDB" title="MariaDB" width="80" height="70">
-<img src="assets/tools/mongodb.svg" alt="MongoDB" title="MongoDB" width="80" height="70">
-<img src="assets/tools/redis.svg" alt="Redis" title="Redis" width="80" height="70">
-<img src="assets/tools/supabase.svg" alt="Supabase" title="Supabase" width="80" height="70">
+<p><img src="assets/tools/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="80" height="70"> <img src="assets/tools/mysql.svg" alt="MySQL" title="MySQL" width="80" height="70"> <img src="assets/tools/mariadb.svg" alt="MariaDB" title="MariaDB" width="80" height="70"> <img src="assets/tools/mongodb.svg" alt="MongoDB" title="MongoDB" width="80" height="70"> <img src="assets/tools/redis.svg" alt="Redis" title="Redis" width="80" height="70"> <img src="assets/tools/supabase.svg" alt="Supabase" title="Supabase" width="80" height="70"></p>
 
 **DevOps**
 
-<img src="assets/tools/docker.svg" alt="Docker" title="Docker" width="80" height="70">
-<img src="assets/tools/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="80" height="70">
-<img src="assets/tools/helm.svg" alt="Helm" title="Helm" width="80" height="70">
-<img src="assets/tools/argocd.svg" alt="Argo CD" title="Argo CD" width="80" height="70">
-<img src="assets/tools/terraform.svg" alt="Terraform" title="Terraform" width="80" height="70">
-<img src="assets/tools/ansible.svg" alt="Ansible" title="Ansible" width="80" height="70">
-<img src="assets/tools/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="80" height="70">
-<img src="assets/tools/nginx.svg" alt="Nginx" title="Nginx" width="80" height="70">
-<img src="assets/tools/azure.svg" alt="Azure" title="Azure" width="80" height="70">
-<img src="assets/tools/linux.svg" alt="Linux" title="Linux" width="80" height="70">
+<p><img src="assets/tools/docker.svg" alt="Docker" title="Docker" width="80" height="70"> <img src="assets/tools/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="80" height="70"> <img src="assets/tools/helm.svg" alt="Helm" title="Helm" width="80" height="70"> <img src="assets/tools/argocd.svg" alt="Argo CD" title="Argo CD" width="80" height="70"> <img src="assets/tools/terraform.svg" alt="Terraform" title="Terraform" width="80" height="70"> <img src="assets/tools/ansible.svg" alt="Ansible" title="Ansible" width="80" height="70"> <img src="assets/tools/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="80" height="70"> <img src="assets/tools/nginx.svg" alt="Nginx" title="Nginx" width="80" height="70"> <img src="assets/tools/azure.svg" alt="Azure" title="Azure" width="80" height="70"> <img src="assets/tools/linux.svg" alt="Linux" title="Linux" width="80" height="70"></p>
 
 **Monitoring**
 
-<img src="assets/tools/prometheus.svg" alt="Prometheus" title="Prometheus" width="80" height="70">
-<img src="assets/tools/grafana.svg" alt="Grafana" title="Grafana" width="80" height="70">
+<p><img src="assets/tools/prometheus.svg" alt="Prometheus" title="Prometheus" width="80" height="70"> <img src="assets/tools/grafana.svg" alt="Grafana" title="Grafana" width="80" height="70"></p>
 
 **Testing**
 
-<img src="assets/tools/jest.svg" alt="Jest" title="Jest" width="80" height="70">
-<img src="assets/tools/vitest.svg" alt="Vitest" title="Vitest" width="80" height="70">
+<p><img src="assets/tools/jest.svg" alt="Jest" title="Jest" width="80" height="70"> <img src="assets/tools/vitest.svg" alt="Vitest" title="Vitest" width="80" height="70"></p>
